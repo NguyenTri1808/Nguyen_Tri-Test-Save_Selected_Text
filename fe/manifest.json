@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Save Selected Text",
+  "version": "1.0.0",
+  "permissions": ["contextMenus"],
+  "host_permissions": ["http://localhost:3000/*"],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "index.html"
+  }
+}
